@@ -17,6 +17,14 @@ A Trello-style Task Management Board built with **React + Vite**.
 - CSS
 - @dnd-kit (Drag & Drop)
 
+## AI Usage
+
+AI was used for:
+- UI design and color combination ideas
+- Debugging React code and fixing errors
+- Guidance for implementing drag-and-drop functionality
+- Improving responsiveness and code optimization
+
 ## Screenshot
 
 ![Task Manager Board](./sprint5Desktopview.png)
